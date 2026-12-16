@@ -849,6 +849,7 @@ var monumentsHistoriques3504002628 = [
 [44.5508676132, 1.26427699, "PA46000091", "Maison dite du Garric-Blanc", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
 [44.493382935, 1.1759313481, "PA46000092", "Domaine de La Gibertie", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
 [44.6749114622, 1.2063104465, "PA46000093", "\u00c9glise Saint-Pierre de Boissi\u00e9rette", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
+[44.9958868159, 1.6464083195, "PA46000094", "Ancienne manufacture Vauzou", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null, "1935"],
 [44.4316862174, 1.0187495727, "PA47000019", "Ch\u00e2teau du Trichot", "arr\u00eat\u00e9", "Sun, 11 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA47000019&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [44.5904146094, 1.0131277202, "PA47000095", "Monument aux morts de la guerre 1914-1918", "arr\u00eat\u00e9", "Sat, 17 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA47000095&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple", "1923"],
 [45.0, 2.0, "PA63000141", "H\u00f4tel des Pins", "arr\u00eat\u00e9", "Tue, 20 Jan 1970", null],
@@ -887,4 +888,5 @@ var monumentsHistoriques3504002628 = [
 [44.2472735451, 1.2223712821, "PA82000047", "Ch\u00e2teau de Lauture", "arr\u00eat\u00e9", "Mon, 19 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA82000047&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [44.0641357774, 1.0229388633, "PA82000049", "\u00c9glise Saint-Nicolas", "arr\u00eat\u00e9", "Mon, 19 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA82000049&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [44.2315120185, 1.1443894211, "PA82000050", "Motte castrale de Haut-Castel", "arr\u00eat\u00e9", "Tue, 20 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA82000050&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
+[44.1001045009, 1.0831370305, "PA82000052", "Maison", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
 ]
