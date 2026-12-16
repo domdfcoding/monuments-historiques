@@ -637,4 +637,6 @@ var monumentsHistoriques2162745516 = [
 [43.762255, 3.882394, "PA34000141", "Couvent des dominicaines des Tourelles", "arr\u00eat\u00e9", "Tue, 20 Jan 1970", null, "1971;1976"],
 [43.7056981318, 3.5102317822, "PA34000143", "Castellas de Montpeyroux", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
 [43.6283723077, 3.4286362445, "PA34000145", "Tour de Bassolhe et sa portion de courtine", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
+[43.472358101, 3.3197157746, "PA34000146", "Ch\u00e2teau de Brescou", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null, "1912;1921"],
+[43.3422589105, 3.2138870496, "PA34000148", "Immeuble dit \u00ab\u00a0la Colonie espagnole\u00a0\u00bb", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null, "1934"],
 ]
