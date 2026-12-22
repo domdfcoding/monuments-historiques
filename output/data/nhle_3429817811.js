@@ -41,6 +41,7 @@ var monumentsHistoriques3429817811 = [
 [50.0596265099, 4.0988521007, "PA00107845", "Ch\u00e2teau", "arr\u00eat\u00e9", "Fri, 09 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA00107845&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [50.1364654666, 4.8220453662, "PA08000011", "Ancien couvent des R\u00e9collets", "arr\u00eat\u00e9", "Wed, 14 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA08000011&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [50.1109212911, 4.7681895867, "PA08000022", "Pont \u00e0 bascule", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null, "1881"],
+[50.1359280767, 4.8248646182, "PA08000023", "\u00c9glise Saint-Hilaire", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
 [50.2947758837, 4.1047370764, "PA59000007", "Vestiges du ch\u00e2teau", "arr\u00eat\u00e9", "Sun, 11 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA59000007&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [50.2887363503, 4.04109927, "PA59000108", "\u00c9glise Saint-Martin dite Notre-Dame des Glaces", "arr\u00eat\u00e9", "Wed, 14 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA59000108&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple", "1928"],
 [50.0593361195, 4.1055673923, "PA59000216", "Maison dite Falleur", "arr\u00eat\u00e9", "Tue, 20 Jan 1970", null, "1936"],
