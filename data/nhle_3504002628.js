@@ -888,5 +888,5 @@ var monumentsHistoriques3504002628 = [
 [44.2472735451, 1.2223712821, "PA82000047", "Ch\u00e2teau de Lauture", "arr\u00eat\u00e9", "Mon, 19 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA82000047&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [44.0641357774, 1.0229388633, "PA82000049", "\u00c9glise Saint-Nicolas", "arr\u00eat\u00e9", "Mon, 19 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA82000049&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [44.2315120185, 1.1443894211, "PA82000050", "Motte castrale de Haut-Castel", "arr\u00eat\u00e9", "Tue, 20 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA82000050&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
-[44.1001045009, 1.0831370305, "PA82000052", "Maison", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
+[44.1001045009, 1.0831370305, "PA82000052", "Maison sise 4 place Bouli et Shatta Simon", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
 ]
