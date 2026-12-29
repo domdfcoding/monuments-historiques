@@ -460,6 +460,7 @@ var monumentsHistoriques3664206538 = [
 [47.31498, 3.587579, "PA58000049", "Ch\u00e2teau de Challement", "arr\u00eat\u00e9", "Sun, 18 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA58000049&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [47.1608979346, 3.3862366384, "PA58000050", "\u00c9glise Saint-Gervais-Saint-Protais", "arr\u00eat\u00e9", "Mon, 19 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA58000050&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [47.3947028346, 3.4335994156, "PA58000060", "\u00c9glise Saint-Pierre-aux-Liens", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
+[47.0634895067, 3.1043151083, "PA58000061", "Domaine de La Montjaie", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null, "1903-1904"],
 [47.7007989076, 3.1940675041, "PA89000001", "Ch\u00e2teau du Fort", "arr\u00eat\u00e9", "Sun, 11 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA89000001&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [47.5173406494, 3.941521333, "PA89000002", "Ch\u00e2teau", "arr\u00eat\u00e9", "Sun, 11 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA89000002&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [47.6934795024, 3.4787844368, "PA89000005", "Ch\u00e2teau de Ch\u00e9ry", "arr\u00eat\u00e9", "Sun, 11 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA89000005&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple", "1828"],
@@ -514,4 +515,5 @@ var monumentsHistoriques3664206538 = [
 [47.4655663877, 3.717326375, "PA89000074", "Maison Zervos dite \u00ab\u00a0La Goulotte\u00a0\u00bb", "arr\u00eat\u00e9", "Tue, 20 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA89000074&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple", "1937;1943"],
 [47.8648720425, 3.3922962285, "PA89000076", "\u00c9glise Saint-Germain", "arr\u00eat\u00e9", "Tue, 20 Jan 1970", null, "1538"],
 [47.8928052851, 3.4372844717, "PA89000078", "\u00c9glise Saint-Germain de Guerchy", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
+[47.666005876, 3.1062914049, "PA89000079", "Domaine de Montr\u00e9al", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
 ]

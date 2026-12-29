@@ -579,6 +579,7 @@ var monumentsHistoriques1414874203 = [
 [47.2817327761, 6.8664264397, "PA25000104", "monument aux morts", "arr\u00eat\u00e9", "Tue, 20 Jan 1970", null, "1921"],
 [47.2411941466, 6.0315688047, "PA25000106", "Monument \u00e0 Louis Pergaud", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
 [47.236081056, 6.0270791415, "PA25000107", "Immeuble, 117 Grande Rue", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null, "1838"],
+[47.0528169912, 6.3840529625, "PA25000108", "Ferme Ody", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null],
 [47.894645639, 6.2413450234, "PA70000001", "Mairie-lavoir et fontaine dite \"Napol\u00e9on\"", "arr\u00eat\u00e9", "Sun, 11 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA70000001&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple", "1832;1840"],
 [47.3819186418, 6.0006637616, "PA70000002", "Grande fontaine", "arr\u00eat\u00e9", "Sun, 11 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA70000002&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple", "1820"],
 [47.7674777872, 6.1043843137, "PA70000003", "Anciennes halles", "arr\u00eat\u00e9", "Sun, 11 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA70000003&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
