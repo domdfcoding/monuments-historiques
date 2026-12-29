@@ -1119,6 +1119,7 @@ var monumentsHistoriques3838499329 = [
 [45.4450269677, 3.1765590733, "PA63000136", "Domaine de la Borie", "arr\u00eat\u00e9", "Mon, 19 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA63000136&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [45.7672307843, 3.0596030376, "PA63000137", "Grand h\u00f4tel et Majestic Palace", "arr\u00eat\u00e9", "Mon, 19 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA63000137&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple", "1865"],
 [45.4149902221, 3.1625906635, "PA63000138", "\u00c9glise de Rivi\u00e8re l\u2019Ev\u00eaque", "arr\u00eat\u00e9", "Mon, 19 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA63000138&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
+[45.8556158932, 3.5469995854, "PA63000139", "H\u00f4tel Nevreze", "arr\u00eat\u00e9", "Mon, 19 Jan 1970", "https://archives-map.culture.gouv.fr/archive/recherche/simple/n:19?RECH_S=PA63000139&RECH_DocumentsNumerises=0&Archives.RECH_Valid=&type=simple"],
 [45.4775775847, 3.1854613226, "PA63000142", "\u00c9glise Saint-Claude", "arr\u00eat\u00e9", "Tue, 20 Jan 1970", null],
 [45.8940058079, 3.1188190903, "PA63000143", "Maison d\u2019arr\u00eat", "arr\u00eat\u00e9", "Tue, 20 Jan 1970", null],
 [45.5428118512, 3.2506202088, "PA63000144", "Gymnase L\u2019Issoirienne", "arr\u00eat\u00e9", "Wed, 21 Jan 1970", null, "1884"],
